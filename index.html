@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erin — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP HEADER & HOTBAR -->
+  <header class="header-global">
+    <div class="hotbar">
+      <div class="brand-container">
+        <div class="brand-name">Erin Sobers</div>
+        <div class="brand-subtext">developer · designer · minimal</div>
+      </div>
+      <nav class="hotbar-nav">
+        <button data-target="about" class="nav-tab active">about</button>
+        <button data-target="building" class="nav-tab">projects</button>
+        <button data-target="creating" class="nav-tab">photos</button>
+        <button data-target="movies" class="nav-tab">movies</button>
+        <button data-target="contact-page" class="nav-tab">contact</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN PAGE VIEWS CONTAINER -->
+  <main class="content-wrapper">
+
+    <!-- ABOUT PAGE -->
+    <section id="about" class="page-view active">
+      <div class="about-grid">
+        
+        <div class="intro-split-wrapper">
+          <div class="hero-intro">
+            <h1 class="greeting">Hi! I'm <span class="accent-name">Erin</span>.</h1>
+            <p class="lead">I build software, document spaces, and write about things that catch my attention.</p>
+            <p class="body-text">This is my personal corner of the web. I use it as a testing ground for experiments, a storage unit for my film photography, and a log of the movies I've spent my evenings with.</p>
+          </div>
+          
+          <div class="profile-image-container">
+            <div class="profile-frame-shadow"></div>
+            <div class="profile-frame-main">
+              <span class="frame-placeholder-label">[ photo ]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-divider"></div>
+        
+        <div class="extended-bio">
+          <h2 class="about-section-title">
+            <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span>Me in a nutshell</span>
+          </h2>
+          <p class="body-text">I have a knack for translating complex technical concepts into everyday language. I obsess over the small details—typography, alignment, and micro-interactions—and love building thoughtful products that feel lightweight, minimal, and completely human.</p>
+          
+          <p class="body-text">Outside of engineering, I am deeply into documenting physical environments, collecting physical banknotes, and exploring global travel hubs. My outlook on life is driven by curiosity, deliberate pacing, and building things slow enough to ensure they are made well. Always a work in progress.</p>
+          <p class="body-text sign-off">I'm glad you're here! Thanks for stopping by.</p>
+        </div>
+
+        <div class="status-container">
+          <div class="status-box">
+            <div class="status-box-left">
+              <div class="status-header">
+                <span class="status-pulse"></span>
+                <span class="status-title">last watched</span>
+              </div>
+              <div class="status-content">
+                <p class="status-title-text">Interstellar</p>
+                <p class="status-body">Christopher Nolan, 2014</p>
+              </div>
+            </div>
+            <svg class="status-box-vector" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h14M5 22h14M19 2v4c0 4-4 6-4 6s4 2 4 6v4M5 2v4c0 4 4 6 4 6s-4 2-4 6v4"></path><path d="M12 12v4"></path></svg>
+          </div>
+
+          <div class="status-box travel-manifest">
+            <div class="status-box-left">
+              <div class="status-header">
+                <span class="status-pulse destination"></span>
+                <span class="status-title">next destination</span>
+              </div>
+              <div class="status-content">
+                <p class="status-title-text">India</p>
+                <p class="status-body manifest-code">COK / BOM — August 2026</p>
+              </div>
+            </div>
+            <svg class="status-box-vector travel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4Z"></path></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS PAGE -->
+    <section id="building" class="page-view">
+      <div class="page-header">
+        <h2 class="icon-header">
+          <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          <span>Projects</span>
+        </h2>
+        <span class="meta-label">last updated · July 2026</span>
+      </div>
+
+      <div class="project-rows-container">
+        <!-- Project 1: Job Application Tracker -->
+        <div class="project-row" data-status="active">
+          <div class="status-bar"></div>
+          <div class="project-main">
+            <div class="top-line">
+              <a class="name" href="#" target="_blank">Job Application Tracker</a>
+              <span class="status-tag">active</span>
+            </div>
+            <p class="project-desc">Full-stack CRUD platform with custom analytics tracking role pipelines and key application-to-interview conversion matrices.</p>
+          </div>
+          <div class="stack"><span>React</span><span>Node.js</span><span>AWS Cloud</span></div>
+        </div>
+
+        <!-- Project 2: Serverless File Processor -->
+        <div class="project-row" data-status="active">
+          <div class="status-bar"></div>
+          <div class="project-main">
+            <div class="top-line">
+              <a class="name" href="#" target="_blank">Serverless File Processor</a>
+              <span class="status-tag">active</span>
+            </div>
+            <p class="project-desc">Cloud-native engine parsing event-driven system scripts via S3 triggers into modular lambda data processing handlers.</p>
+          </div>
+          <div class="stack"><span>AWS S3</span><span>AWS Lambda</span><span>CloudWatch</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTOS PAGE -->
+    <section id="creating" class="page-view">
+      <div class="page-header">
+        <h2 class="icon-header">
+          <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+          <span>Photos</span>
+        </h2>
+        <span class="meta-label">photography — select an album</span>
+      </div>
+      <div class="album-grid" id="album-directory">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </section>
+
+    <!-- DYNAMIC ALBUM SUB-PAGE VIEW -->
+    <section id="album-view" class="page-view sub-page">
+      <div class="page-header">
+        <div class="breadcrumbs">
+          <button id="back-to-albums">← Albums</button>
+          <span class="separator">/</span>
+          <h2 id="current-album-title">Album Name</h2>
+        </div>
+        <span class="meta-label" id="current-album-meta">Location Info</span>
+      </div>
+      <div class="ovo-gallery-grid" id="gallery-container">
+        <!-- Photos inside selected album go here -->
+      </div>
+    </section>
+
+    <!-- MOVIES PAGE -->
+    <section id="movies" class="page-view">
+      <div class="page-header">
+        <h2 class="icon-header">
+          <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect><line x1="7" y1="2" x2="7" y2="22"></line><line x1="17" y1="2" x2="17" y2="22"></line><line x1="2" y1="12" x2="22" y2="12"></line><line x1="2" y1="7" x2="7" y2="7"></line><line x1="2" y1="17" x2="7" y2="17"></line><line x1="17" y1="17" x2="22" y2="17"></line><line x1="17" y1="7" x2="22" y2="7"></line></svg>
+          <span>Movies</span>
+        </h2>
+        <span class="meta-label">last updated · July 2026</span>
+      </div>
+      <p class="section-sub">loosely ranked, mostly gut feeling</p>
+      <div id="movie-list"></div>
+    </section>
+
+    <!-- DEDICATED SEPARATE CONTACT PAGE VIEW -->
+    <section id="contact-page" class="page-view">
+      <div class="page-header">
+        <h2 class="icon-header">
+          <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Contact</span>
+        </h2>
+        <span class="meta-label">Open to 2027 Co-op Opportunities</span>
+      </div>
+      
+      <div class="contact-card-split">
+        <div class="contact-methods-list">
+          <p class="contact-intro">Let's build something minimal together. Get in touch directly or parse through my active documentation.</p>
+          <ul class="clean-contact-links">
+            <li><span class="link-label">Email</span> <a href="mailto:soberserin@gmail.com" class="txt-link">soberserin@gmail.com</a></li>
+            <li><span class="link-label">GitHub</span> <a href="https://github.com/heyitsmeerin" target="_blank" class="txt-link">github.com/heyitsmeerin</a></li>
+            <li><span class="link-label">LinkedIn</span> <a href="https://www.linkedin.com/in/erin-sobers/" target="_blank" class="txt-link">linkedin.com/in/erin-sobers</a></li>
+          </ul>
+        </div>
+        
+        <div class="resume-download-box">
+          <div class="resume-meta">
+            <span class="doc-type">PDF Document</span>
+            <span class="doc-size">Updated July 2026</span>
+          </div>
+          <p class="resume-callout">Erin_Resume.pdf</p>
+          <a href="javascript:void(0)" class="action-download-btn">
+            <span>Download Resume</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="8 17 12 21 16 17"></polyline><line x1="12" y1="12" x2="12" y2="21"></line><path d="M20.88 18.09A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.29"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GLOBAL BALANCED FOOTER -->
+  <footer class="footer-global">
+    <div class="footer-left">
+      <button class="theme-minimal-toggle" id="theme-btn" aria-label="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+    </div>
+    <div class="footer-center">
+      <span class="domain-identity">erinsobers.com</span>
+      <span class="visitor-count" id="visitor-count" aria-live="polite">···</span>
+    </div>
+    <div class="footer-right">
+      <div class="social-cluster">
+        <a href="https://github.com/heyitsmeerin" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg></a>
+        <a href="https://www.linkedin.com/in/erin-sobers/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PHOTO LIGHTBOX OVERLAY -->
+  <div class="lightbox-overlay" id="photo-lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+
+    <div class="lightbox-content">
+      <div class="lightbox-frame">
+        <span class="lightbox-code" id="lightbox-code"></span>
+      </div>
+      <div class="lightbox-caption">
+        <span class="lightbox-title" id="lightbox-title"></span>
+        <span class="lightbox-detail" id="lightbox-detail"></span>
+      </div>
+      <span class="lightbox-position" id="lightbox-position"></span>
+    </div>
+
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

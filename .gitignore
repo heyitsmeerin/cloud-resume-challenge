@@ -1,0 +1,25 @@
+# macOS & Editor files
+.DS_Store
+.vscode/
+
+# Environment & secrets
+.env
+*.env
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# AWS SAM / Terraform build & state files
+.aws-sam/
+.terraform/
+terraform/.build/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
