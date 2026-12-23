@@ -1,4 +1,4 @@
-# Erin Sobers — AWS Cloud Resume Challenge
+# AWS Cloud Resume Challenge
 
 My personal portfolio site built for the [AWS Cloud Resume Challenge](https://cloudresumechallenge.dev/docs/the-challenge/aws/), hosted at **[erinsobers.com](https://erinsobers.com)**.
 
