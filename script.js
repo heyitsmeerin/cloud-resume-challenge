@@ -20,21 +20,22 @@
     });
   });
 
-  /* ---------- FOOTER VISITOR COUNTER (styled to match site) ---------- */
+  /* ---------- FOOTER VISITOR COUNTER (AWS API Gateway + Lambda + DynamoDB) ---------- */
   const visitorCountEl = document.getElementById('visitor-count');
 
   if (visitorCountEl) {
-    // Abacus is a free counter API built specifically to be called via
-    // fetch/XHR directly from client-side JS (unlike badge-image services,
-    // which are meant only to be embedded as <img> and don't send CORS
-    // headers for raw fetch reads).
-    const NAMESPACE = 'erinsobers.dev';
-    const KEY = 'site-visits-v2';
+    const VISITOR_API_URL = 'https://mkpaevimj6.execute-api.us-east-1.amazonaws.com/visit';
 
-    fetch(`https://abacus.jasoncameron.dev/hit/${NAMESPACE}/${KEY}`)
-      .then(res => res.json())
+    fetch(VISITOR_API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+    })
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
       .then(data => {
-        const count = typeof data?.value === 'number' ? data.value : null;
+        const count = typeof data?.count === 'number' ? data.count : null;
         visitorCountEl.textContent = count !== null
           ? `${count.toLocaleString()} visits`
           : '';
