@@ -1,28 +1,37 @@
 # AWS Cloud Resume Challenge
 
-My personal portfolio site built for the [AWS Cloud Resume Challenge](https://cloudresumechallenge.dev/docs/the-challenge/aws/), hosted at **[erinsobers.com](https://erinsobers.com)**.
+![Backend CI](https://github.com/heyitsmeerin/cloud-resume-challenge/actions/workflows/backend-ci.yml/badge.svg)
+![Frontend Deploy](https://github.com/heyitsmeerin/cloud-resume-challenge/actions/workflows/frontend-deploy.yml/badge.svg)
 
-It combines a minimal static frontend with a serverless visitor-counter API provisioned entirely through **Terraform** and tested/deployed via **GitHub Actions**.
+My personal portfolio site built for the [AWS Cloud Resume Challenge](https://cloudresumechallenge.dev/docs/the-challenge/aws/), hosted live at **[erinsobers.com](https://erinsobers.com)**.
+
+It combines a minimal static frontend with a serverless visitor-counter API provisioned entirely through **Terraform**, tested with **pytest**, and automatically validated and deployed via **GitHub Actions**.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    User([Visitor Browser]) -->|HTTPS| CF[Amazon CloudFront]
-    CF --> S3[(Amazon S3\nStatic Site)]
-    User -->|POST /visit| APIGW[API Gateway\nHTTP API]
-    APIGW --> Lambda[AWS Lambda\nPython 3.12]
-    Lambda -->|Atomic ADD| DDB[(Amazon DynamoDB\nPay-Per-Request)]
-    Lambda -.-> Logs[CloudWatch Logs]
+    User(["Visitor Browser"]) -->|HTTPS| CF["Amazon CloudFront"]
+    CF -->|OAC| S3[("Amazon S3 Static Site")]
+    User -->|POST /visit| APIGW["API Gateway HTTP API"]
+    APIGW --> Lambda["AWS Lambda (Python 3.12)"]
+    Lambda -->|Atomic ADD| DDB[("Amazon DynamoDB")]
+    Lambda -.-> Logs["CloudWatch Logs"]
 ```
+
+## Key Engineering Decisions
+
+- **Concurrency-safe counter:** Uses DynamoDB's atomic `ADD` update expression (`update_item`) instead of read-modify-write so simultaneous visitors never overwrite each other's counts.
+- **Least-privilege security:** Lambda's IAM execution role is scoped strictly to `dynamodb:UpdateItem` on the single counter table ARN (plus CloudWatch Logs), and API Gateway enforces CORS for `erinsobers.com` with rate throttling (`10 req/s`, burst `20`).
+- **Private S3 + automated deploys:** CloudFront serves static assets over HTTPS while S3 stays private; pushing to `main` automatically syncs changed files to S3 and invalidates the CloudFront cache.
+- **Reproducible infrastructure:** All backend resources (DynamoDB, IAM, Lambda packaging, API Gateway) are declared in Terraform with a committed `.terraform.lock.hcl` provider lock file.
 
 ## Tech Stack
 
 - **Frontend:** HTML, CSS, vanilla JavaScript (dark/light theme toggle, photo lightbox, tabbed SPA navigation)
 - **Hosting & CDN:** Amazon S3, Amazon CloudFront, HTTPS/TLS custom domain (`erinsobers.com`)
-- **Backend API:** AWS API Gateway (HTTP API), AWS Lambda (Python 3.12, `boto3`), Amazon DynamoDB (atomic `ADD` updates)
-- **Security:** Least-privilege IAM role scoped strictly to `dynamodb:UpdateItem` on the counter table, strict CORS origins, API throttling
-- **IaC & CI/CD:** Terraform, `pytest`, GitHub Actions
+- **Backend API:** AWS API Gateway (HTTP API), AWS Lambda (Python 3.12, `boto3`), Amazon DynamoDB (`PAY_PER_REQUEST`)
+- **IaC, Testing & CI/CD:** Terraform, `pytest`, GitHub Actions
 
 ## Repository Structure
 
@@ -39,9 +48,10 @@ flowchart LR
 ├── terraform/
 │   ├── main.tf                 # DynamoDB, IAM, Lambda, API Gateway
 │   ├── variables.tf            # Configurable inputs
-│   └── outputs.tf              # Live API endpoint & resource names
+│   ├── outputs.tf              # Live API endpoint & resource names
+│   └── .terraform.lock.hcl     # Locked Terraform provider versions
 └── .github/workflows/
-    ├── backend-ci.yml          # Runs pytest + terraform validate on push/PR
+    ├── backend-ci.yml          # Runs pytest + terraform fmt/validate on push & PR
     └── frontend-deploy.yml     # Syncs frontend to S3 & invalidates CloudFront
 ```
 
@@ -65,14 +75,14 @@ terraform plan
 terraform apply
 ```
 
-Terraform outputs a `visitor_api_endpoint` URL (`https://...execute-api.../visit`). Copy that URL into `script.js` to switch the live site counter to your AWS backend.
+Terraform outputs `visitor_api_endpoint` (`https://...execute-api.../visit`), which `script.js` calls via `POST` to increment and display the visit count.
 
 ## CI/CD Setup (GitHub Secrets)
 
-Add these repository secrets under **Settings → Secrets and variables → Actions** to enable automatic frontend deploys:
+Repository secrets configured under **Settings → Secrets and variables → Actions** for automatic frontend deploys:
 
 - `AWS_ACCESS_KEY_ID`
 - `AWS_SECRET_ACCESS_KEY`
-- `AWS_REGION` (e.g. `us-east-1`)
+- `AWS_REGION` (`us-east-1`)
 - `S3_BUCKET_NAME`
 - `CLOUDFRONT_DISTRIBUTION_ID`
