@@ -448,7 +448,8 @@
     margin-bottom: 0.35rem;
   }
   
-  .project-main a.name {
+  .project-main a.name,
+  .project-main .name.project-name-static {
     font-family: var(--font-display);
     font-weight: 700;
     font-size: 1.05rem;
@@ -478,6 +479,52 @@
     color: var(--ink-soft);
     font-size: 0.95rem;
     max-width: 46ch;
+  }
+
+  .project-bullets {
+    margin: 0.45rem 0 0;
+    padding-left: 1.1rem;
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    line-height: 1.5;
+    max-width: 48ch;
+  }
+
+  .project-bullets li + li {
+    margin-top: 0.25rem;
+  }
+
+  .project-links {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.7rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+  }
+
+  .project-link {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1px;
+    transition: border-color var(--speed) ease, color var(--speed) ease;
+  }
+
+  a.project-link:hover {
+    border-color: var(--ink);
+  }
+
+  .project-link.is-empty {
+    color: var(--ink-faint);
+    opacity: 0.5;
+    border-bottom-style: dashed;
+    cursor: default;
+  }
+
+  .link-sep {
+    color: var(--ink-faint);
+    opacity: 0.5;
   }
   
   .stack {

@@ -115,7 +115,16 @@
               <a class="name" href="https://github.com/heyitsmeerin/cloud-resume-challenge" target="_blank" rel="noopener noreferrer">AWS Cloud Resume Challenge</a>
               <span class="status-tag">active</span>
             </div>
-            <p class="project-desc">Serverless portfolio hosted on private S3 + CloudFront with a Terraform-provisioned visitor-counter API (API Gateway, Python Lambda, atomic DynamoDB), pytest unit tests, and automated GitHub Actions CI/CD.</p>
+            <ul class="project-bullets">
+              <li>Hosted on private S3 + CloudFront with HTTPS and custom domain via OAC.</li>
+              <li>Built a Terraform-managed visitor API (API Gateway, Python Lambda, atomic DynamoDB) with least-privilege IAM &amp; CORS.</li>
+              <li>Automated pytest checks, Terraform validation, and S3/CloudFront deploys via GitHub Actions.</li>
+            </ul>
+            <div class="project-links">
+              <a class="project-link" href="https://erinsobers.com" target="_blank" rel="noopener noreferrer">Live ↗</a>
+              <span class="link-sep">·</span>
+              <a class="project-link" href="https://github.com/heyitsmeerin/cloud-resume-challenge" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
           </div>
           <div class="stack"><span>Terraform</span><span>AWS Lambda</span><span>DynamoDB</span><span>GitHub Actions</span></div>
         </div>
@@ -125,10 +134,19 @@
           <div class="status-bar"></div>
           <div class="project-main">
             <div class="top-line">
-              <span class="name" style="font-family: var(--font-display); font-weight: 700; font-size: 1.05rem;">Personal Finance &amp; Cashflow Platform</span>
+              <span class="name project-name-static">Personal Finance &amp; Cashflow Platform</span>
               <span class="status-tag">in progress</span>
             </div>
-            <p class="project-desc">Full-stack platform for bank CSV ingestion, idempotent deduplication, budgeting, and spending analytics backed by a containerized FastAPI service, PostgreSQL, and AWS.</p>
+            <ul class="project-bullets">
+              <li>Bank CSV ingestion with S3 presigned uploads and SHA-256 idempotent deduplication.</li>
+              <li>Containerized FastAPI REST API with PostgreSQL schema, migrations, and pytest suite.</li>
+              <li>React + TypeScript dashboard for budgets, categories, and monthly cashflow trends.</li>
+            </ul>
+            <div class="project-links">
+              <span class="project-link is-empty" aria-disabled="true">Live</span>
+              <span class="link-sep">·</span>
+              <span class="project-link is-empty" aria-disabled="true">GitHub</span>
+            </div>
           </div>
           <div class="stack"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>AWS</span></div>
         </div>
@@ -138,10 +156,19 @@
           <div class="status-bar"></div>
           <div class="project-main">
             <div class="top-line">
-              <span class="name" style="font-family: var(--font-display); font-weight: 700; font-size: 1.05rem;">Multi-Agent Document Reviewer</span>
+              <span class="name project-name-static">Multi-Agent Document Reviewer</span>
               <span class="status-tag">planned</span>
             </div>
-            <p class="project-desc">Multi-agent AI workflow for financial and policy PDFs combining structured extraction, RAG compliance checks, deterministic Python anomaly flags, and human-in-the-loop audit trails.</p>
+            <ul class="project-bullets">
+              <li>Multi-agent pipeline for financial and policy PDFs with structured JSON extraction &amp; page citations.</li>
+              <li>RAG compliance checks paired with deterministic Python math/anomaly rules.</li>
+              <li>Human-in-the-loop approval UI with full audit trail and trace logging.</li>
+            </ul>
+            <div class="project-links">
+              <span class="project-link is-empty" aria-disabled="true">Live</span>
+              <span class="link-sep">·</span>
+              <span class="project-link is-empty" aria-disabled="true">GitHub</span>
+            </div>
           </div>
           <div class="stack"><span>Python</span><span>FastAPI</span><span>RAG</span><span>AWS Bedrock</span></div>
         </div>
