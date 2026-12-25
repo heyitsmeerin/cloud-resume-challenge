@@ -8,6 +8,7 @@ on:
       - "style.css"
       - "script.js"
       - "Pictures/**"
+      - "Erin_Resume.pdf"
       - ".github/workflows/frontend-deploy.yml"
   workflow_dispatch:
 

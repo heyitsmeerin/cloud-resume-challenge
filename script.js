@@ -179,11 +179,15 @@
   albumDirectory.innerHTML = '';
   Object.keys(albumData).forEach(key => {
     const item = albumData[key];
+    const coverSrc = item.cover || item.photos.find(p => p.src)?.src;
+    const frameContent = coverSrc
+      ? `<img src="${coverSrc}" alt="${item.title} cover" loading="lazy">`
+      : `<span class="airport-code-display">${item.code}</span>`;
     const card = document.createElement('div');
     card.className = 'album-card';
     card.innerHTML = `
       <div class="ovo-frame">
-        <span class="airport-code-display">${item.code}</span>
+        ${frameContent}
       </div>
       <div class="ovo-label-group">
         <span class="primary-title">${item.title}</span>
@@ -205,9 +209,12 @@
     album.photos.forEach((photo, index) => {
       const element = document.createElement('div');
       element.className = 'ovo-photo-card';
+      const frameContent = photo.src
+        ? `<img src="${photo.src}" alt="${photo.title}" loading="lazy">`
+        : `<span class="airport-code-display" style="font-size:1.2rem; opacity:0.25;">${album.code}</span>`;
       element.innerHTML = `
         <div class="ovo-frame">
-           <span class="airport-code-display" style="font-size:1.2rem; opacity:0.25;">${album.code}</span>
+          ${frameContent}
         </div>
         <div class="ovo-label-group">
           <span class="primary-title">${photo.title}</span>
@@ -244,8 +251,13 @@
   function renderLightbox() {
     const album = albumData[activeLightboxAlbumKey];
     const photo = album.photos[activeLightboxIndex];
+    const lightboxFrame = lightbox.querySelector('.lightbox-frame');
 
-    lightboxCode.textContent = album.code;
+    if (photo.src) {
+      lightboxFrame.innerHTML = `<img src="${photo.src}" alt="${photo.title}">`;
+    } else {
+      lightboxFrame.innerHTML = `<span class="lightbox-code" id="lightbox-code">${album.code}</span>`;
+    }
     lightboxTitle.textContent = photo.title;
     lightboxDetail.textContent = photo.detail;
     lightboxPosition.textContent = `${activeLightboxIndex + 1} / ${album.photos.length}`;
