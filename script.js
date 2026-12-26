@@ -190,7 +190,7 @@
       extendedLocation: 'Florence / Italy (2025)',
       photos: [
         { title: 'FLORENCE DUOMO SKYLINE', detail: '43.7632° N, 11.2650° E', src: 'Pictures/FLR/IMG_1242.jpeg' },
-        { title: 'BRONZE DAVID STATUE', detail: '43.7629° N, 11.2651° E', src: 'Pictures/FLR/IMG_1248.jpeg' }
+        { title: 'BRONZE DAVID STATUE', detail: '43.7629° N, 11.2651° E', src: 'Pictures/FLR/IMG_1248.jpeg', pos: '50% 15%' }
       ]
     },
     'psa': {
@@ -304,8 +304,9 @@
     album.photos.forEach((photo, index) => {
       const element = document.createElement('div');
       element.className = 'ovo-photo-card';
+      const posStyle = photo.pos ? ` style="object-position: ${photo.pos};"` : '';
       const frameContent = photo.src
-        ? `<img src="${photo.src}" alt="${photo.title}" loading="lazy">`
+        ? `<img src="${photo.src}" alt="${photo.title}" loading="lazy"${posStyle}>`
         : `<span class="airport-code-display" style="font-size:1.2rem; opacity:0.25;">${album.code}</span>`;
       element.innerHTML = `
         <div class="ovo-frame">
