@@ -68,104 +68,202 @@
 
   /* ---------- OVO-STYLIZED CONTRAST INVERTING ALBUMS ---------- */
   const albumData = {
-    // ROW 1: Western Core
-    'yyz': {
-      code: 'YYZ',
-      title: 'TORONTO',
-      countLabel: '3 FRAMES',
-      extendedLocation: 'Toronto / Canada (2020-2025)',
-      photos: [
-        { title: 'UNION STATION AT DUSK', detail: '35MM FILM' },
-        { title: 'GARDINER EXPRESSWAY GRAIN', detail: 'PORTRA 400' },
-        { title: 'LAKE ONTARIO HORIZON', detail: 'TRI-X 400' }
-      ]
-    },
     'zrh': {
       code: 'ZRH',
       title: 'ZÜRICH',
-      countLabel: '3 FRAMES',
-      extendedLocation: 'Zürich / Switzerland (2026)',
+      countLabel: '8 FRAMES',
+      extendedLocation: 'Zürich / Switzerland (2025)',
       photos: [
-        { title: 'LIMMAT RIVER REFLECTIONS', detail: 'ILFORD HP5' },
-        { title: 'ALTSTADT ALLEYWAYS', detail: 'CHROME' },
-        { title: 'ALPS FROM THE DISTANCE', detail: 'RAW SHOT' }
+        { title: 'RHINE FALLS', detail: '47.6774° N, 8.6149° E', src: 'Pictures/ZRH/IMG_0927.jpeg' },
+        { title: 'UETLIBERG TOWER', detail: '47.3511° N, 8.4907° E', src: 'Pictures/ZRH/IMG_0960.jpeg' },
+        { title: 'MISTY VALLEY VIEW', detail: '47.3494° N, 8.4922° E', src: 'Pictures/ZRH/IMG_0964.jpeg' },
+        { title: 'UETLIBERGBAHN TRAIN', detail: '47.3519° N, 8.4874° E', src: 'Pictures/ZRH/IMG_0976.jpeg' },
+        { title: 'SINGING CHRISTMAS TREE', detail: '47.3751° N, 8.5395° E', src: 'Pictures/ZRH/IMG_0987.jpeg' },
+        { title: 'CHRISTMAS MARKET TREE', detail: '47.3660° N, 8.5459° E', src: 'Pictures/ZRH/IMG_1005.jpeg' },
+        { title: 'ZÜRICH OPERA HOUSE STEPS', detail: '47.3653° N, 8.5463° E', src: 'Pictures/ZRH/IMG_1009.jpeg' },
+        { title: 'ZÜRICH OPERA HOUSE', detail: '47.3654° N, 8.5466° E', src: 'Pictures/ZRH/IMG_1010.jpeg' }
       ]
     },
     'cdg': {
       code: 'CDG',
       title: 'PARIS',
-      countLabel: '2 FRAMES',
-      extendedLocation: 'Paris / France (2024)',
+      countLabel: '34 FRAMES',
+      extendedLocation: 'Paris / France (2025)',
       photos: [
-        { title: 'METRO LINE 6 VIEW', detail: 'PORTRA 160' },
-        { title: 'SEINE UNDERPASS SHADOWS', detail: 'B&W GRAIN' }
+        { title: 'EIFFEL TOWER FROM BELOW', detail: '48.8589° N, 2.2936° E', src: 'Pictures/CDG/IMG_1491.jpeg' },
+        { title: 'HOLIDAY FACADE LIGHTS', detail: '48.8668° N, 2.3064° E', src: 'Pictures/CDG/IMG_1513.jpeg' },
+        { title: 'ILLUMINATED TREE AVENUE', detail: '48.8670° N, 2.3064° E', src: 'Pictures/CDG/IMG_1516.jpeg' },
+        { title: 'PARIS METRO SIGN AT NIGHT', detail: '48.8685° N, 2.3095° E', src: 'Pictures/CDG/IMG_1518.jpeg' },
+        { title: 'NOTRE-DAME AT DUSK', detail: '48.8535° N, 2.3486° E', src: 'Pictures/CDG/IMG_1528.jpeg' },
+        { title: 'CATHEDRAL VAULTED NAVE', detail: '48.8533° N, 2.3490° E', src: 'Pictures/CDG/IMG_1542.jpeg' },
+        { title: 'SEINE RIVER SUNSET', detail: '48.8533° N, 2.3471° E', src: 'Pictures/CDG/IMG_1548.jpeg' },
+        { title: 'LEFT BANK INTERSECTION', detail: '48.8533° N, 2.3470° E', src: 'Pictures/CDG/IMG_1551.jpeg' },
+        { title: 'SAINTE-CHAPELLE STAINED GLASS', detail: '48.8553° N, 2.3444° E', src: 'Pictures/CDG/IMG_1564.jpeg' },
+        { title: 'GOTHIC STAINED GLASS APSE', detail: '48.8554° N, 2.3450° E', src: 'Pictures/CDG/IMG_1566.jpeg' },
+        { title: 'STARRY VAULTED CEILING', detail: '48.8554° N, 2.3450° E', src: 'Pictures/CDG/IMG_1567.jpeg' },
+        { title: 'LOUVRE GLASS PYRAMID', detail: '48.8615° N, 2.3360° E', src: 'Pictures/CDG/IMG_1572.jpeg' },
+        { title: 'LOUVRE PAVILION FACADE', detail: '48.8611° N, 2.3349° E', src: 'Pictures/CDG/IMG_1580.jpeg' },
+        { title: 'WINGED VICTORY OF SAMOTHRACE', detail: '48.8602° N, 2.3366° E', src: 'Pictures/CDG/IMG_1589.jpeg' },
+        { title: 'FRAMED CEILING PAINTING', detail: '48.8599° N, 2.3370° E', src: 'Pictures/CDG/IMG_1592.jpeg' },
+        { title: 'SCULPTED STONE CEILING', detail: '48.8598° N, 2.3368° E', src: 'Pictures/CDG/IMG_1593.jpeg' },
+        { title: 'GALERIE D\'APOLLON CEILING', detail: '48.8597° N, 2.3365° E', src: 'Pictures/CDG/IMG_1594.jpeg' },
+        { title: 'CIRCULAR RENAISSANCE PAINTING', detail: '48.8598° N, 2.3361° E', src: 'Pictures/CDG/IMG_1601.jpeg' },
+        { title: 'GOLD-LEAF SAINT PANEL', detail: '48.8598° N, 2.3362° E', src: 'Pictures/CDG/IMG_1604.jpeg' },
+        { title: 'ALTARPIECE WITH MADONNA', detail: '48.8598° N, 2.3362° E', src: 'Pictures/CDG/IMG_1605.jpeg' },
+        { title: 'MADONNA & CHILD PANEL', detail: '48.8599° N, 2.3363° E', src: 'Pictures/CDG/IMG_1606.jpeg' },
+        { title: 'CRUCIFIXION PANEL PAINTING', detail: '48.8598° N, 2.3360° E', src: 'Pictures/CDG/IMG_1607.jpeg' },
+        { title: 'MONA LISA IN GALLERY', detail: '48.8602° N, 2.3353° E', src: 'Pictures/CDG/IMG_1615.jpeg' },
+        { title: 'PAINTED DOME CROSSING', detail: '48.8601° N, 2.3353° E', src: 'Pictures/CDG/IMG_1621.jpeg' },
+        { title: 'OVAL CLASSICAL CEILING', detail: '48.8604° N, 2.3342° E', src: 'Pictures/CDG/IMG_1638.jpeg' },
+        { title: 'STUCCO & FRESCO CEILING', detail: '48.8599° N, 2.3372° E', src: 'Pictures/CDG/IMG_1645.jpeg' },
+        { title: 'APOTHEOSIS OF HOMER', detail: '48.8598° N, 2.3376° E', src: 'Pictures/CDG/IMG_1649.jpeg' },
+        { title: 'TAPESTRY SALON HALL', detail: '48.8610° N, 2.3379° E', src: 'Pictures/CDG/IMG_1654.jpeg' },
+        { title: 'VENUS DE MILO', detail: '48.8599° N, 2.3373° E', src: 'Pictures/CDG/IMG_1671.jpeg' },
+        { title: 'GREAT SPHINX OF TANIS', detail: '48.8609° N, 2.3369° E', src: 'Pictures/CDG/IMG_1678.jpeg' },
+        { title: 'PALAIS GARNIER TORCHERE', detail: '48.8718° N, 2.3323° E', src: 'Pictures/CDG/IMG_1686.jpeg' },
+        { title: 'OPERA HOUSE GRAND STAIRCASE', detail: '48.8717° N, 2.3319° E', src: 'Pictures/CDG/IMG_1688.jpeg' },
+        { title: 'GILDED OPERA FOYER CEILING', detail: '48.8717° N, 2.3325° E', src: 'Pictures/CDG/IMG_1697.jpeg' },
+        { title: 'PALAIS GARNIER AUDITORIUM', detail: '48.8719° N, 2.3317° E', src: 'Pictures/CDG/IMG_1706.jpeg' }
       ]
     },
-    // ROW 2: Asia Hubs (Middle Position)
-    'cok': {
-      code: 'COK',
-      title: 'KOCHI',
-      countLabel: '3 FRAMES',
-      extendedLocation: 'Kochi / India (2025)',
+    'lhr': {
+      code: 'LHR',
+      title: 'LONDON',
+      countLabel: '5 FRAMES',
+      extendedLocation: 'London & Cornwall / UK (2025)',
       photos: [
-        { title: 'CHINESE FISHING NETS SUNSET', detail: 'PORTRA 400' },
-        { title: 'FORT KOCHI BACKWATERS', detail: '35MM GLASS' },
-        { title: 'MATTANCHERRY ALLEYWAYS', detail: 'TRI-X 400' }
+        { title: 'SUNSET ABOVE THE CLOUDS', detail: '52.7087° N, 1.3130° W', src: 'Pictures/LHR/IMG_1720.jpeg' },
+        { title: 'CORNWALL SEA CLIFFS', detail: '50.3154° N, 5.2335° W', src: 'Pictures/LHR/IMG_1747.jpeg' },
+        { title: 'STONE RAILWAY VIADUCT', detail: '50.3424° N, 4.7973° W', src: 'Pictures/LHR/IMG_1752.jpeg' },
+        { title: 'ROCKY COASTAL COVE', detail: '50.3282° N, 4.6448° W', src: 'Pictures/LHR/IMG_1756.jpeg' },
+        { title: 'LONDON EYE AT NIGHT', detail: '51.5044° N, 0.1165° W', src: 'Pictures/LHR/IMG_1769.jpeg' }
       ]
     },
-    'bkk': {
-      code: 'BKK',
-      title: 'BANGKOK',
-      countLabel: '3 FRAMES',
-      extendedLocation: 'Bangkok / Thailand (2025)',
-      photos: [
-        { title: 'CHAO PHRAYA BOAT BLUR', detail: 'SHUTTER DRAG' },
-        { title: 'WAT ARUN SPIRES MORNING', detail: 'FUJI CHROME' },
-        { title: 'YAOWARAT ROAD NIGHT NEON', detail: 'CINESTILL 800T' }
-      ]
-    },
-    'sin': {
-      code: 'SIN',
-      title: 'SINGAPORE',
-      countLabel: '3 FRAMES',
-      extendedLocation: 'Singapore (2025)',
-      photos: [
-        { title: 'MARINA BAY LIGHT TRAILS', detail: 'RAW SHOT' },
-        { title: 'SUPER-TREE CANOPY GEOMETRY', detail: 'PORTRA 160' },
-        { title: 'CHINATOWN SHOPHOUSE LINES', detail: '35MM CINESTILL' }
-      ]
-    },
-    // ROW 3: Italy Collective (Bottom Position)
     'fco': {
       code: 'FCO',
       title: 'ROME',
-      countLabel: '3 FRAMES',
-      extendedLocation: 'Rome / Italy (2024)',
+      countLabel: '36 FRAMES',
+      extendedLocation: 'Rome & Vatican / Italy (2025)',
       photos: [
-        { title: 'TRASTEVERE ALLEY LIGHT', detail: 'KODAK ULTRAMAX' },
-        { title: 'COLOSSEUM SHADOW LINES', detail: 'B&W GRAIN' },
-        { title: 'TIBER RIVER DUSK', detail: 'PORTRA 160' }
+        { title: 'VATICAN COURTYARD FACADE', detail: '41.9059° N, 12.4545° E', src: 'Pictures/FCO/IMG_1260.jpeg' },
+        { title: 'DARK MARBLE BUST', detail: '41.9064° N, 12.4548° E', src: 'Pictures/FCO/IMG_1264.jpeg' },
+        { title: 'VENUS & CUPID STATUE', detail: '41.9064° N, 12.4547° E', src: 'Pictures/FCO/IMG_1289.jpeg' },
+        { title: 'CLASSICAL MARBLE STATUE', detail: '41.9065° N, 12.4548° E', src: 'Pictures/FCO/IMG_1292.jpeg' },
+        { title: 'DRAPED GODDESS STATUE', detail: '41.9066° N, 12.4543° E', src: 'Pictures/FCO/IMG_1320.jpeg' },
+        { title: 'COFFERED BARREL VAULT', detail: '41.9066° N, 12.4543° E', src: 'Pictures/FCO/IMG_1327.jpeg' },
+        { title: 'RED & GOLD COFFERED CEILING', detail: '41.9058° N, 12.4545° E', src: 'Pictures/FCO/IMG_1333.jpeg' },
+        { title: 'SKY FRESCO CEILING PANEL', detail: '41.9059° N, 12.4541° E', src: 'Pictures/FCO/IMG_1339.jpeg' },
+        { title: 'HEXAGONAL FRESCO PANEL', detail: '41.9057° N, 12.4541° E', src: 'Pictures/FCO/IMG_1340.jpeg' },
+        { title: 'GILDED HEXAGON FRESCO', detail: '41.9057° N, 12.4541° E', src: 'Pictures/FCO/IMG_1342.jpeg' },
+        { title: 'ORNATE GALLERY CEILING I', detail: '41.9049° N, 12.4542° E', src: 'Pictures/FCO/IMG_1355.jpeg' },
+        { title: 'ORNATE GALLERY CEILING II', detail: '41.9046° N, 12.4542° E', src: 'Pictures/FCO/IMG_1356.jpeg' },
+        { title: 'ORNATE GALLERY CEILING III', detail: '41.9045° N, 12.4542° E', src: 'Pictures/FCO/IMG_1357.jpeg' },
+        { title: 'ORNATE GALLERY CEILING IV', detail: '41.9042° N, 12.4542° E', src: 'Pictures/FCO/IMG_1358.jpeg' },
+        { title: 'MAP GALLERY VAULT', detail: '41.9043° N, 12.4542° E', src: 'Pictures/FCO/IMG_1361.jpeg' },
+        { title: 'GALLERY OF MAPS', detail: '41.9043° N, 12.4542° E', src: 'Pictures/FCO/IMG_1362.jpeg' },
+        { title: 'PASTORAL CEILING FRESCO', detail: '41.9041° N, 12.4542° E', src: 'Pictures/FCO/IMG_1363.jpeg' },
+        { title: 'CITYSCAPE CEILING FRESCO', detail: '41.9039° N, 12.4544° E', src: 'Pictures/FCO/IMG_1364.jpeg' },
+        { title: 'GOLD-FRAMED FRESCO PANEL', detail: '41.9035° N, 12.4542° E', src: 'Pictures/FCO/IMG_1366.jpeg' },
+        { title: 'PERSPECTIVE VAULT FRESCO', detail: '41.8987° N, 12.4613° E', src: 'Pictures/FCO/IMG_1382.jpeg' },
+        { title: 'BLUE DOME FRESCO', detail: '41.9033° N, 12.4552° E', src: 'Pictures/FCO/IMG_1385.jpeg' },
+        { title: 'FOUR MEDALLIONS VAULT', detail: '41.9032° N, 12.4553° E', src: 'Pictures/FCO/IMG_1390.jpeg' },
+        { title: 'CROSS-VAULTED FRESCO', detail: '41.9032° N, 12.4546° E', src: 'Pictures/FCO/IMG_1393.jpeg' },
+        { title: 'DARK COFFERED ARCH', detail: '41.9038° N, 12.4548° E', src: 'Pictures/FCO/IMG_1406.jpeg' },
+        { title: 'BLACK & GOLD COFFERS', detail: '41.9038° N, 12.4548° E', src: 'Pictures/FCO/IMG_1409.jpeg' },
+        { title: 'CIRCULAR PROPHET FRESCO', detail: '41.9026° N, 12.4550° E', src: 'Pictures/FCO/IMG_1415.jpeg' },
+        { title: 'RAPHAEL ROOMS FRESCO', detail: '41.9037° N, 12.4550° E', src: 'Pictures/FCO/IMG_1417.jpeg' },
+        { title: 'ANGELS & POPE FRESCO', detail: '41.9039° N, 12.4556° E', src: 'Pictures/FCO/IMG_1418.jpeg' },
+        { title: 'PAPAL CREST VAULT', detail: '41.9034° N, 12.4557° E', src: 'Pictures/FCO/IMG_1421.jpeg' },
+        { title: 'HERALDIC CEILING MEDALLION', detail: '41.9042° N, 12.4546° E', src: 'Pictures/FCO/IMG_1422.jpeg' },
+        { title: 'BLUE CREST VAULT', detail: '41.9053° N, 12.4539° E', src: 'Pictures/FCO/IMG_1426.jpeg' },
+        { title: 'ST. PETER\'S BASILICA', detail: '41.9021° N, 12.4576° E', src: 'Pictures/FCO/IMG_1437.jpeg' },
+        { title: 'SANT\'AGNESE IN AGONE', detail: '41.8998° N, 12.4731° E', src: 'Pictures/FCO/IMG_1450.jpeg' },
+        { title: 'FOUNTAIN OF THE FOUR RIVERS', detail: '41.8990° N, 12.4732° E', src: 'Pictures/FCO/IMG_1452.jpeg' },
+        { title: 'PANTHEON IN THE RAIN', detail: '41.8993° N, 12.4771° E', src: 'Pictures/FCO/IMG_1456.jpeg' },
+        { title: 'TREVI FOUNTAIN OCEANUS', detail: '41.9008° N, 12.4833° E', src: 'Pictures/FCO/IMG_1478.jpeg' }
       ]
     },
     'flr': {
       code: 'FLR',
       title: 'FLORENCE',
-      countLabel: '3 FRAMES',
-      extendedLocation: 'Florence / Italy (2024)',
+      countLabel: '2 FRAMES',
+      extendedLocation: 'Florence / Italy (2025)',
       photos: [
-        { title: 'DUOMO OVERLOOK PANORAMA', detail: '35MM CHROME' },
-        { title: 'PONTE VECCHIO REFLECTIONS', detail: 'PORTRA 400' },
-        { title: 'TUSCAN HILLSIDE HAZE', detail: 'GOLD 200' }
+        { title: 'FLORENCE DUOMO SKYLINE', detail: '43.7632° N, 11.2650° E', src: 'Pictures/FLR/IMG_1242.jpeg' },
+        { title: 'BRONZE DAVID STATUE', detail: '43.7629° N, 11.2651° E', src: 'Pictures/FLR/IMG_1248.jpeg' }
       ]
     },
     'psa': {
       code: 'PSA',
       title: 'PISA',
-      countLabel: '2 FRAMES',
-      extendedLocation: 'Pisa / Italy (2024)',
+      countLabel: '4 FRAMES',
+      extendedLocation: 'Pisa / Italy (2025)',
       photos: [
-        { title: 'PIAZZA DEI MIRACOLI ARCHES', detail: 'ILFORD HP5' },
-        { title: 'ARNO RIVERSTONE GEOMETRY', detail: 'RAW SHOT' }
+        { title: 'PISA BAPTISTERY', detail: '43.7228° N, 10.3958° E', src: 'Pictures/PSA/IMG_1225.jpeg' },
+        { title: 'LEANING TOWER OF PISA', detail: '43.7225° N, 10.3956° E', src: 'Pictures/PSA/IMG_1230.jpeg' },
+        { title: 'FALLEN ANGEL SCULPTURE', detail: '43.7232° N, 10.3966° E', src: 'Pictures/PSA/IMG_1232.jpeg' },
+        { title: 'OLD STONE CITY GATE', detail: '43.7230° N, 10.3982° E', src: 'Pictures/PSA/IMG_1233.jpeg' }
+      ]
+    },
+    'cok': {
+      code: 'COK',
+      title: 'KOCHI',
+      countLabel: '5 FRAMES',
+      extendedLocation: 'Kochi / India (2026)',
+      photos: [
+        { title: 'OVERLOOKING KOCHI GREENERY', detail: '9.5774° N, 76.5567° E', src: 'Pictures/COK/IMG_2676.jpeg' },
+        { title: 'TOWERING APARTMENT FACADE', detail: '9.5775° N, 76.5565° E', src: 'Pictures/COK/IMG_2684.jpeg' },
+        { title: 'WEDDING HALL STAGE', detail: '10.0091° N, 76.3179° E', src: 'Pictures/COK/IMG_2697.jpeg' },
+        { title: 'CHINESE FISHING NET AT DUSK', detail: '9.9680° N, 76.2415° E', src: 'Pictures/COK/IMG_2710.jpeg' },
+        { title: 'LIT STREET & MINIBUS', detail: '9.9819° N, 76.2748° E', src: 'Pictures/COK/IMG_2713.jpeg' }
+      ]
+    },
+    'bkk': {
+      code: 'BKK',
+      title: 'BANGKOK',
+      countLabel: '21 FRAMES',
+      extendedLocation: 'Krabi & Bangkok / Thailand (2026)',
+      photos: [
+        { title: 'LITTLE HOME AO NANG ALLEY', detail: '8.0400° N, 98.8194° E', src: 'Pictures/BKK/IMG_2736.jpeg' },
+        { title: 'CAFE WINDOW & GREENERY', detail: '8.0399° N, 98.8194° E', src: 'Pictures/BKK/IMG_2740.jpeg' },
+        { title: 'LONGTAIL BOAT IN LAGOON', detail: '7.6829° N, 98.7674° E', src: 'Pictures/BKK/IMG_2765.jpeg' },
+        { title: 'BEACH FIRE SHOW AT NIGHT', detail: '8.0320° N, 98.8211° E', src: 'Pictures/BKK/IMG_2789.jpeg' },
+        { title: 'LIMESTONE CLIFFS FROM BOAT', detail: '8.0181° N, 98.8312° E', src: 'Pictures/BKK/IMG_2805.jpeg' },
+        { title: 'RAILAY SEA CLIFF', detail: '8.0119° N, 98.8378° E', src: 'Pictures/BKK/IMG_2808.jpeg' },
+        { title: 'LONGTAIL BOAT BY CLIFFS', detail: '8.0114° N, 98.8379° E', src: 'Pictures/BKK/IMG_2818.jpeg' },
+        { title: 'LIT LIMESTONE CAVE STAIRWAY', detail: 'GPS UNAVAILABLE', src: 'Pictures/BKK/IMG_2839.jpeg' },
+        { title: 'AO NANG STREET & CLIFF', detail: '8.0114° N, 98.8404° E', src: 'Pictures/BKK/IMG_2869.jpeg' },
+        { title: 'RED LANTERN FOOTBRIDGE', detail: '8.0383° N, 98.8168° E', src: 'Pictures/BKK/IMG_2884.jpeg' },
+        { title: 'RAINY BANGKOK SIDE STREET', detail: '13.7405° N, 100.5601° E', src: 'Pictures/BKK/IMG_2890.jpeg' },
+        { title: 'MULTILEVEL MALL ATRIUM', detail: '13.7387° N, 100.5607° E', src: 'Pictures/BKK/IMG_2891.jpeg' },
+        { title: 'INDOOR FLOATING MARKET', detail: '13.7267° N, 100.5098° E', src: 'Pictures/BKK/IMG_2898.jpeg' },
+        { title: 'GIANT DACHSHUND SCULPTURE', detail: '13.7265° N, 100.5113° E', src: 'Pictures/BKK/IMG_2916.jpeg' },
+        { title: 'CHAO PHRAYA SKYLINE AT NIGHT', detail: '13.7262° N, 100.5108° E', src: 'Pictures/BKK/IMG_2931.jpeg' },
+        { title: 'GRAND PALACE PAVILION', detail: '13.7518° N, 100.4930° E', src: 'Pictures/BKK/IMG_2957.jpeg' },
+        { title: 'GOLDEN GARUDA STATUES', detail: '13.7511° N, 100.4926° E', src: 'Pictures/BKK/IMG_2995.jpeg' },
+        { title: 'GRAND PALACE SPIRES & GARDENS', detail: '13.7505° N, 100.4916° E', src: 'Pictures/BKK/IMG_3022.jpeg' },
+        { title: 'RECLINING BUDDHA', detail: '13.7467° N, 100.4919° E', src: 'Pictures/BKK/IMG_3033.jpeg' },
+        { title: 'YAOWARAT CHINATOWN SIGNS', detail: '13.7414° N, 100.5082° E', src: 'Pictures/BKK/IMG_3084.jpeg' },
+        { title: 'FLORAL CHARACTER DISPLAY', detail: '13.7373° N, 100.5602° E', src: 'Pictures/BKK/IMG_3096.jpeg' }
+      ]
+    },
+    'sin': {
+      code: 'SIN',
+      title: 'SINGAPORE',
+      countLabel: '11 FRAMES',
+      extendedLocation: 'Singapore (2026)',
+      photos: [
+        { title: 'BUDDHA TOOTH RELIC TEMPLE', detail: '1.2812° N, 103.8448° E', src: 'Pictures/SIN/IMG_2431.jpeg' },
+        { title: 'GILDED TEMPLE STATUES', detail: '1.2813° N, 103.8444° E', src: 'Pictures/SIN/IMG_2441.jpeg' },
+        { title: 'CHINATOWN MARKET STREET', detail: '1.2827° N, 103.8439° E', src: 'Pictures/SIN/IMG_2451.jpeg' },
+        { title: 'SRI MARIAMMAN TEMPLE', detail: '1.2826° N, 103.8455° E', src: 'Pictures/SIN/IMG_2457.jpeg' },
+        { title: 'SOTA ENTRANCE STEPS', detail: '1.2995° N, 103.8486° E', src: 'Pictures/SIN/IMG_2461.jpeg' },
+        { title: 'CLOUD FOREST WATERFALL', detail: '1.2841° N, 103.8659° E', src: 'Pictures/SIN/IMG_2487.jpeg' },
+        { title: 'JEEP IN THE FOLIAGE', detail: '1.2840° N, 103.8658° E', src: 'Pictures/SIN/IMG_2517.jpeg' },
+        { title: 'MARINA BAY SANDS', detail: '1.2836° N, 103.8646° E', src: 'Pictures/SIN/IMG_2594.jpeg' },
+        { title: 'SUPERTREE GROVE AT NIGHT', detail: '1.2818° N, 103.8642° E', src: 'Pictures/SIN/IMG_2607.jpeg' },
+        { title: 'MERLION STATUE', detail: '1.2866° N, 103.8545° E', src: 'Pictures/SIN/IMG_2639.jpeg' },
+        { title: 'JEWEL RAIN VORTEX', detail: '1.3602° N, 103.9895° E', src: 'Pictures/SIN/IMG_2643.jpeg' }
       ]
     }
   };
@@ -179,10 +277,7 @@
   albumDirectory.innerHTML = '';
   Object.keys(albumData).forEach(key => {
     const item = albumData[key];
-    const coverSrc = item.cover || item.photos.find(p => p.src)?.src;
-    const frameContent = coverSrc
-      ? `<img src="${coverSrc}" alt="${item.title} cover" loading="lazy">`
-      : `<span class="airport-code-display">${item.code}</span>`;
+    const frameContent = `<span class="airport-code-display">${item.code}</span>`;
     const card = document.createElement('div');
     card.className = 'album-card';
     card.innerHTML = `

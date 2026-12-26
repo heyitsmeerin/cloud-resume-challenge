@@ -872,27 +872,29 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 100%;
-    max-width: 480px;
+    width: auto;
+    max-width: min(90vw, 1100px);
   }
 
   .lightbox-frame {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    background: var(--lightbox-frame-bg);
-    border: 1px solid var(--lightbox-frame-border);
-    border-radius: 2px;
     display: flex;
     align-items: center;
     justify-content: center;
+    background: transparent;
+    border: none;
+    border-radius: 2px;
     overflow: hidden;
   }
 
   .lightbox-frame img {
-    width: 100%;
-    height: 100%;
+    width: auto;
+    height: auto;
+    max-width: min(82vw, 1040px);
+    max-height: 76vh;
     object-fit: contain;
     display: block;
+    border: 1px solid var(--lightbox-frame-border);
+    border-radius: 2px;
   }
 
   .lightbox-code {
