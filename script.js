@@ -190,7 +190,7 @@
       extendedLocation: 'Florence / Italy (2025)',
       photos: [
         { title: 'FLORENCE DUOMO SKYLINE', detail: '43.7632° N, 11.2650° E', src: 'Pictures/FLR/IMG_1242.jpeg' },
-        { title: 'BRONZE DAVID STATUE', detail: '43.7629° N, 11.2651° E', src: 'Pictures/FLR/IMG_1248.jpeg', pos: '50% 15%' }
+        { title: 'BRONZE DAVID STATUE', detail: '43.7629° N, 11.2651° E', src: 'Pictures/FLR/IMG_1248.jpeg' }
       ]
     },
     'psa': {

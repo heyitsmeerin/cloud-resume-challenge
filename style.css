@@ -570,6 +570,11 @@
     object-fit: cover;
     display: block;
   }
+
+  /* Match photo gallery thumbnails to 3:4 portrait shots so nothing gets chopped */
+  .ovo-gallery-grid .ovo-frame {
+    aspect-ratio: 3 / 4;
+  }
   
   .airport-code-display {
     font-family: var(--font-display);
